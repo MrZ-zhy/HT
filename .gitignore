@@ -1,0 +1,15 @@
+# 服务器可执行文件（不需要部署到 Netlify）
+*.exe
+
+# 日志和临时文件
+nginx/logs/
+nginx/temp/
+caddy/*.pem
+caddy/*.key
+
+# 批处理脚本
+*.bat
+
+# 系统文件
+.DS_Store
+Thumbs.db
